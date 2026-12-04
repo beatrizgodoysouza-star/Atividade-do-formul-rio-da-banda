@@ -1,0 +1,41 @@
+[
+  {
+    "id": "ba70a596-0fdd-4179-8f38-16667d75d155",
+    "nome": "Beatriz Godoy",
+    "email": "beatrizgodoysouza@gmail.com",
+    "telefone": "19992819215",
+    "data_do_evento": "2026-12-10",
+    "horario": "14:30",
+    "local": "ESC",
+    "nome_evento": "Show de talentos",
+    "publico": "1000",
+    "duracao": "02:00",
+    "ambiente": "Fechado"
+  },
+  {
+    "id": "d1ef6ff4-39b7-4d14-8004-64126bc6f93e",
+    "nome": "Beatriz Godoy",
+    "email": "beatrizgodoysouza@gmail.com",
+    "telefone": "19992819215",
+    "data_do_evento": "2026-12-10",
+    "horario": "14:30",
+    "local": "ESC",
+    "nome_evento": "Show de talentos",
+    "publico": "1000",
+    "duracao": "02:00",
+    "ambiente": "Fechado"
+  },
+  {
+    "id": "82c4a9c7-8009-4886-89d4-7670602b8ec5",
+    "nome": "Beatriz Godoy",
+    "email": "beatrizgodoysouza@gmail.com",
+    "telefone": "19992819215",
+    "data_do_evento": "2026-12-26",
+    "horario": "22:00",
+    "local": "Associação Atlética Santarritense",
+    "nome_evento": "Festa Diretoria",
+    "publico": "5000",
+    "duracao": "07:00",
+    "ambiente": "Fechado"
+  }
+]

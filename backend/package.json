@@ -1,0 +1,14 @@
+{
+  "name": "atividade-banda",
+  "version": "1.0.0",
+  "description": "api para receber dados do front-end",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --watch servidor.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Bia Godoy",
+  "license": "ISC",
+  "type": "module"
+}
