@@ -1,8 +1,8 @@
-*{
+* {
     box-sizing: border-box;
 }
 
-body{
+body {
     margin: 0;
     background-image: url('https://musicnonstop.uol.com.br/wp-content/uploads/2021/05/1200px-Coldplay_-_Global-Citizen-Festival_Hamburg_14.jpg');
     background-size: cover;
@@ -12,22 +12,71 @@ body{
     font-family: Arial, sans-serif;
 }
 
-main{
+.cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 50px;
+    background-color: rgba(15, 18, 46, 0.95);
+    border-bottom: 2px solid #263db1;          
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+.logo a {
+    font-size: 22px;
+    font-weight: bold;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.menu ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 25px;
+    align-items: center;
+}
+
+.menu a {
+    color: #adb2d9;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    color: #ffffff;
+}
+
+.menu 
+.botao-contato {
+    background-color: #263db1;
+    color: #ffffff;
+    padding: 8px 18px;
+    border-radius: 6px;
+}
+
+.menu 
+.botao-contato:hover {
+    background-color: #0299b7;
+}
+
+main {
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 20px;
-    min-height: 100vh;
+    padding: 40px 20px; 
+    min-height: calc(100vh - 65px); 
     background-color: rgba(11, 13, 33, 0.55);
 }
 
-
-.area-formulario{
+.area-formulario {
     width: 100%;
-    max-width: 500px;
+    max-width: 550px;
 }
 
-.formulario{
+.formulario {
     background-color: rgba(173, 178, 217, 0.92);
     width: 100%;
     padding: 35px;
@@ -36,35 +85,35 @@ main{
     box-shadow: 0 4px 15px rgba(87, 151, 240, 0.749);
 }
 
-.formulario h1{
+.formulario h1 {
     margin-top: 0;
     margin-bottom: 15px;
     text-align: center;
     color: #0d395a;
 }
 
-.formulario h2{
+.formulario h2 {
     font-size: 18px;
     color: #0d395a;
-    border-bottom: 1px solid #263db1; /* combinando com a borda */
+    border-bottom: 1px solid #263db1;
     padding-bottom: 5px;
     margin-top: 25px;
     margin-bottom: 15px;
 }
 
-.campo{
+.campo {
     margin-bottom: 18px;
 }
 
-.campo label{
+.campo label {
     display: block;
     margin-bottom: 5px;
     font-weight: bold;
-    color: #0d395a; /* ALTERADO: azul escuro para dar leitura no fundo claro do form */
+    color: #0d395a; 
 }
 
 .campo input,
-.campo select{
+.campo select {
     width: 100%;
     padding: 10px;
     border-radius: 6px;
@@ -74,16 +123,34 @@ main{
     color: #ffffff;
 }
 
-button{
+button {
     width: 100%;
     padding: 12px;
     margin-top: 10px;
     border: none;
     border-radius: 6px;
-    background-color: #263db1; /* ALTERADO: rosa vibrante que combina com a foto */
+    background-color: #263db1;
     color: #ffffff;
     font-size: 16px;
     font-weight: bold;
     cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #1b2d8a;
+}
+
+.campo_data_hora {
+    display: flex;      
+    gap: 16px;          
+    width: 100%;
+}
+
+.campo_data_hora 
+.campo {
+    flex: 1;            
+    display: flex;
+    flex-direction: column;
 }
 
